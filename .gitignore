@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+outputs/
+*.csv
+*.html
+# Giữ mẫu lớn trên Google Drive BIM_Resources
+samples/*.dwg
+samples/*.rvt
+samples/*.ifc
+samples/*.dxf
